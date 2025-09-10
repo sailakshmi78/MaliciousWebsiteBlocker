@@ -1,0 +1,16 @@
+# === Malicious Website Blocker: requirements.txt ===
+
+# 🔒 Flask (used if converted to a web version later)
+Flask==3.0.3
+
+# 🌐 Used for checking URLs, external API requests
+requests==2.31.0
+
+# 🛠️ The following libraries are used but DO NOT require installation via pip:
+# - tkinter         => built-in (used for GUI)
+# - smtplib         => built-in (used for email sending)
+# - email.mime      => built-in (used to format email)
+# - random, string  => built-in (used for password generation)
+# - base64, io, os  => built-in (used for image embedding and system ops)
+
+# No need to list standard library modules in requirements.txt

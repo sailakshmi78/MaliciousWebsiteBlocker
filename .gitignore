@@ -1,0 +1,33 @@
+# Ignore everything by default
+*
+
+# Track only these files/folders
+!app.py
+!templates/
+!README.md
+!requirements.txt
+
+# Ignore Python bytecode
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Ignore virtual environments
+.venv/
+env/
+venv/
+
+# Ignore build and executable files
+dist/
+build/
+*.spec
+*.exe
+
+# Ignore system files
+.DS_Store
+Thumbs.db
+nul
+
+# Ignore IDE/editor files
+.vscode/
+.idea/
